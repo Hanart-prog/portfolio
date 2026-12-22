@@ -9,7 +9,7 @@ export const commonAbout = {
     image: profileImage,
   },
   contact: {
-    email: 'sharifhanat359@gmail.com',
+    email: 'hanatsharif.1012@gmail.com',
     location: 'Columbus, OH',
     linkedin: 'https://www.linkedin.com/in/hanat-sharif/',
     github: 'https://github.com/Hanart-prog',
