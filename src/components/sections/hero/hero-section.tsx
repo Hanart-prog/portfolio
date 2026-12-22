@@ -28,7 +28,7 @@ export const HeroSection = (): ReactElement => {
         <Tooltip>
           <TooltipTrigger asChild>
             <a
-              href="mailto:sharifhanat359@gmail.com"
+              href="mailto:hanatsharif.1012@gmail.com"
               className="flex size-6 items-center justify-center text-[#191919] transition-opacity duration-300 hover:opacity-60 dark:text-white"
               aria-label={t('contact.email')}
             >
