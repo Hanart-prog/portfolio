@@ -18,7 +18,6 @@ export const about: About = {
       institution: 'The Ohio State University',
       degree:
         'Bachelor of Science in Computer Science, Minor in Information Security · GPA 3.7',
-      period: 'Expected May 2028',
       endDate: '2028-05',
     },
   ],

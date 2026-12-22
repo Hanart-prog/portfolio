@@ -1,6 +1,6 @@
 export interface Education {
   institution: string;
   degree: string;
-  period: string;
+  period?: string;
   endDate: string;
 }
