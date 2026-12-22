@@ -27,7 +27,7 @@ const resources = {
       theme: { toggle: 'Theme' },
       hero: {
         greeting: "Hi, I'm",
-        role: 'Software Engineer · Seeking SWE internships',
+        role: 'Software Engineer',
         tagline:
           "I build full stack products and the cloud infrastructure behind them. I'm an engineer who loves to learn and loves to code.",
         scrollToAbout: 'About',
@@ -86,7 +86,7 @@ const resources = {
       contact: {
         title: 'Contact',
         description:
-          'I’m looking for software engineering internships. Have a role or opportunity in mind? Get in touch.',
+          'Have a role or opportunity in mind? Get in touch.',
         usefulLinks: 'Useful links:',
         sendMessage: 'Send me a message',
         emailSubject: 'Portfolio contact from {{name}}',
